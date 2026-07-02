@@ -1,0 +1,149 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    padding: 20px;
+    width: 98vw;
+    border: none;
+    background-color: rgb(168, 162, 162);
+    display: flex;
+    justify-content: space-between;
+
+}
+
+ul{
+    display: flex;
+}
+
+li,a{
+    text-decoration: none;
+    list-style: none;
+    font-size: 20px;
+    font-weight: 900;
+    color: black;
+    padding: 10px;
+}
+
+ul li a:hover{
+               border-radius: 20px;
+               background-color: gray;
+               color: orange;
+               transition: 0.4s;
+}
+
+.head1{
+    color: #FFD700;
+
+}
+
+.hero-section{
+               width: 98vw;
+               height: 55vh;
+               border: none;
+               background-image: url(./images/images\ \(4\).jpg);
+               background-repeat: no-repeat;
+               background-position: center;
+               background-size: cover;
+               display: flex;
+               flex-direction: column;
+               justify-content: center;
+               align-items: center;
+               line-height: 60px;
+}
+
+.head2{
+    
+    /* text-align: center; */
+    font-size: 50px;
+    color:#FFD700;
+}
+
+.para{
+    /* margin-top: 10px; */
+    /* text-align: center; */
+    font-size: 18px;
+    color: white;
+    
+    
+}
+
+.hero-btn{
+    font-weight: 900;
+     border-color: wheat;
+    border-radius: 10px;
+    margin-top: 40px;
+    padding: 10px;
+}
+
+.hero-btn:hover{
+    color: orange;
+    background-color: white;
+    transition: 0.4s;
+}
+
+/* About Section Start */
+
+#about-section{
+    width: 98vw;
+    height: 50vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    line-height: 60px;
+}
+
+#head1{
+    font-size: 60px;
+    font-weight: 900;
+}
+
+
+#third-section{
+    width: 98vw;
+    height: 50vh;
+    line-height: 20px;
+    display: flex;
+    background-color: rgb(236, 236, 236);
+    justify-content: space-between;
+    align-items: center;
+}
+
+#box{
+    width: 30vw;
+    height: 30vh;
+    line-height: 24px;
+    background-color: rgb(255, 255, 255);
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+}
+
+#head3{
+    text-align: center;
+}
+
+#para2{
+    text-align: center;
+}
+
+#footer-section{
+    width: 98vw;
+    height: 15ch;
+    border: 2px solid;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#para3{
+    color: white;
+}
